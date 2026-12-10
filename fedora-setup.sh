@@ -38,7 +38,7 @@ usermod -aG libvirt kenneth
 
 # Install Flatpak packages
 echo "Installing Flatpak packages:"
-flatpak install -y flathub com.chirpmyradio.chirp com.github.tchx84.Flatseal io.github.realmazharhussain.GdmSettings org.jellyfin.JellyfinDesktop org.onlyoffice.desktopeditors net.nokyan.Resources
+flatpak install -y flathub com.chirpmyradio.chirp com.github.tchx84.Flatseal org.freecad.FreeCAD io.github.realmazharhussain.GdmSettings org.jellyfin.JellyfinDesktop org.onlyoffice.desktopeditors net.nokyan.Resources
 
 # Configure dnf
 echo "Configuring dnf:"
